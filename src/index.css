@@ -1,0 +1,41 @@
+* {
+  font-family: 'arial';
+}
+
+body {
+  padding: 50px;
+}
+
+h2 {
+  color: #00376a;
+}
+
+p {
+  background-color: #0084ff;
+  color: #000000;
+  padding: 20px;
+  font-weight: bold;
+  justify-content: center;;
+}
+
+h3 {
+  background-color: white;
+  width: 230px;
+  height: 25px;
+  margin-left: 180px;
+  border-radius: 20px;
+}
+
+ul li {
+  display: inline;
+  list-style-type: none;  /* tirar pontos do li */
+  font-weight: bold;
+  margin: 15px;
+  
+  }
+
+img {
+  width: auto;
+  height: 150px;
+  padding-top: 20px;
+}
