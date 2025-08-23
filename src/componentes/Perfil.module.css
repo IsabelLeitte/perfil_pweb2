@@ -1,6 +1,7 @@
 .pessoaContainer {
     background-color: rgb(134, 190, 255);
     border: 1px solid #000000;
+    margin:0;
 }
 
 .pessoaContent {

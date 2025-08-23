@@ -13,7 +13,9 @@ function App() {
         Cidade = "Itanhaem"
         Bairro = "Savoy"
         Foto = "https://wallpapercave.com/wp/wp6231922.jpg"
-        Filmes = "Guerreira do k-pop, Festa no céu, Viva a vida é uma festa "
+        Filme1 = "Guerreira do k-pop,  "
+        Filme2 = "Festa no céu,"
+        Filme3 = "Viva a vida é uma festa"
       />
     </div>
   )
